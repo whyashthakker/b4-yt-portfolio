@@ -1,6 +1,7 @@
 export default function About() {
   return (
     <div className="min-h-screen bg-gray-50">
+      
       {/* Navigation */}
       <nav className="sticky top-0 bg-white/80 backdrop-blur-sm border-b border-gray-200 z-50">
         <div className="max-w-6xl mx-auto px-6 py-4">
